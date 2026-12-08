@@ -19,7 +19,7 @@ I specialize in taking products from **0 to 1**. In my free time i build and shi
 I value challenging roles where I get to work with a high-growth team to build and scale  products. Let’s connect on [LinkedIn](https://www.linkedin.com/in/syedmohsin01/) or via [Email](mailto:mmsyed00@gmail.com).
 
 <div style="display: flex; justify-content: start; width: auto">
-  <a href="https://docs.google.com/document/d/1j7Dg7hegz628Cw84P1bch8I8fF8V0UgBWyNLQubKZlY/export?format=pdf"  style="width: 300px" target="_blank">
+  <a href="https://drive.google.com/file/d/1yu3joGluTGw-buHYuju22PYICVibJ7Jn/view?usp=sharing"  style="width: 300px" target="_blank">
     <img src="attachments/resume_popup.webp" style="width: 100%; height: auto; display: block;">
   </a>
 </div>
@@ -34,7 +34,7 @@ Following is a small showcase of things I've worked on:
 
 Single-handedly designed and built an end-to-end quick-commerce MVP to anchor VC funding rounds, delivering a friction-less user journey from discovery to checkout.
 
-[mixedwash.in](https://mixedwash.in)
+[mixedwash.co.in](https://www.mixedwash.co.in/)
 
 <div style="display: flex; justify-content: center; width: 100%; margin: 32px 0px;">
   <video 
